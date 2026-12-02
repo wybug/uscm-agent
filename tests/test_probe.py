@@ -183,7 +183,7 @@ def test_probe_two_level_flow_with_nested(tmp_path):
 
 def test_probe_direct_flow(tmp_path):
     """feature -> mainline directly, no nested merges: mainline=true."""
-    from tests.conftest import init_repo, make_merge
+    from conftest import init_repo, make_merge
     repo = init_repo(tmp_path / "direct")
     for n in (11, 12, 13):
         make_merge(repo, n, [f"src/main/java/com/x/A{n}.java"])
