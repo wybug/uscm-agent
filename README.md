@@ -6,7 +6,8 @@ governing *where changes land*, which is where structural debt compounds.
 
 This is the software artifact of the USCM-CC change-cost model (paper: *"Complexity
 as Change Cost: A Unified Software Complexity Model and the Solvability Boundary
-of AI Coding Agents"*; see [THEORY.md](THEORY.md) for the code↔theory map). The statistical core is deterministic, auditable, and
+of AI Coding Agents"*, [arXiv:2612.00752](https://arxiv.org/abs/2612.00752);
+see [THEORY.md](THEORY.md) for the code↔theory map). The statistical core is deterministic, auditable, and
 reproducible; it is exposed twice — as a CLI for humans and CI, and as an MCP
 server for AI coding agents.
 
@@ -249,6 +250,8 @@ edition.
 ## Citation
 
 See [CITATION.cff](CITATION.cff). Please cite both the artifact and the paper.
+The paper is on arXiv as [2612.00752](https://arxiv.org/abs/2612.00752)
+(DOI 10.48550/arXiv.2612.00752).
 
 ## License
 

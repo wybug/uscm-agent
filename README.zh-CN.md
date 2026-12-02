@@ -4,7 +4,7 @@
 在持续迭代中把技术债务与复杂度维持在合理区间，因为结构性的债正是在放置中
 复利累积的。
 
-本仓库是 USCM-CC 变更成本统一货币模型（论文）的软件 artifact；代码与论文
+本仓库是 USCM-CC 变更成本统一货币模型（论文，[arXiv:2612.00752](https://arxiv.org/abs/2612.00752)）的软件 artifact；代码与论文
 构造的精确对应见 [THEORY.md](THEORY.md)（英文）。统计决策核心是确定性的、
 可审计、可复现，通过 CLI（人类 / CI）与 MCP server（AI 编程智能体）双通道
 暴露。
@@ -153,4 +153,4 @@ where = "path"
 
 ## 引用与许可
 
-见 [CITATION.cff](CITATION.cff)（请同时引用 artifact 与论文）；MIT 许可。
+见 [CITATION.cff](CITATION.cff)（请同时引用 artifact 与论文；论文见 [arXiv:2612.00752](https://arxiv.org/abs/2612.00752)）；MIT 许可。
