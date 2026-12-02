@@ -214,7 +214,7 @@ stay inside (R2′).
 | Out-of-sample system | 74 repos / 2,882 units: frozen-coef AUC 0.586 ≈ local refit 0.592; Java 0.60–0.85, front-end ~0.51 | held-out microservice system |
 | R1′ replay (decision validity) | τ=0.38, 164 flags / 10 months; flagged → heavily scattered (N₁≥6) 0.81 vs 0.43 (**lift 1.88**); Φ top-tercile lift 1.64 | per-merge replay, pre-event info only — *correlational* |
 | Out-of-sample DDD-layered monorepo | 402 mainline merges / 138 features; module-level label degenerate (94%) → business-package units; local law log nMR **+0.69** (direction replicates); replay precision 0.692 vs 0.371 (**lift 1.87**) | [validation case](docs/validation-case.md) |
-| Out-of-sample data-warehouse script repository | 1,226 mainline merges / 140 calibration units; business-subject units (`dw`); local law log nMR **+0.89**, GA **−0.90** (both directions replicate); pooled prior cold AUC 0.668 ≥ local refit 0.633; direction stable under five label counterfactuals | [validation case](docs/validation-case-dw.md) |
+| Out-of-sample data-warehouse script repository | 1,226 mainline merges / 140 calibration units; business-subject units (`dw`); local law log nMR **+0.89**, GA **−0.90** (both directions replicate); pooled prior cold AUC 0.668 ≥ local refit 0.633; direction stable under four label counterfactuals | [validation case](docs/validation-case-dw.md) |
 | Φ universal scale law | rejected (R² median 0.09) → replaced by local quantile budgets | model v2 |
 
 **Boundary declaration** (ships with every deployment): this model provides

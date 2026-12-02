@@ -32,8 +32,10 @@ FRONT_MARKS = ("src/views/", "src/pages/", "/pages/", "src/components/",
 DW_SQL_EXTS = (".sql", ".hql")
 DW_SHARE = 0.8
 DW_LAYERS = ("ods", "dim", "dwd", "dws", "ads")
-DW_ENGINE_DIRS = {"fs", "mc", "holo", "es", "sdb", "fsec", "mysql", "doris",
-                  "hive", "kudu", "maxcompute", "aliyun", "local", "tmp"}
+# Directory segments after a bare layer directory that name an engine, never
+# a subject (early layout ``cdm/dwd/<domain>/<subject>/<engine>/``).
+DW_ENGINE_DIRS = {"fs", "mc", "holo", "es", "sdb", "mysql", "doris", "hive",
+                  "kudu", "maxcompute", "aliyun", "local", "tmp"}
 # Operation / placeholder words that can follow a layer in a script name
 # (``ods_ops_ddl_abc``, ``dws_dml_abc``): never a domain, never a subject.
 DW_NON_SUBJECTS = {"ddl", "dml", "all", "tmp", "temp", "test", "old", "new",

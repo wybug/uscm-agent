@@ -71,7 +71,7 @@ directions replicate, at a magnitude close to the prior.
 
 ## What the label is made of (sensitivity)
 
-The scatter label is "a requirement spans ≥ 3 subjects". Three name-level
+The scatter label is "a requirement spans ≥ 3 subjects". Four name-level
 counterfactuals show what that is made of (same rows, same fit):
 
 | Variant | positives | log nMR | GA | AUC, pooled prior |
