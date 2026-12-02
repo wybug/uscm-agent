@@ -153,4 +153,4 @@ where = "path"
 
 ## 引用与许可
 
-见 [CITATION.cff](CITATION.cff)（请同时引用 artifact 与论文；论文见 [arXiv:2612.00752](https://arxiv.org/abs/2612.00752)）；MIT 许可。
+见 [CITATION.cff](CITATION.cff)（请同时引用 artifact 与论文；论文见 [arXiv:2612.00752](https://arxiv.org/abs/2612.00752)，DOI [10.48550/arXiv.2612.00752](https://doi.org/10.48550/arXiv.2612.00752)）；MIT 许可。

@@ -251,7 +251,7 @@ edition.
 
 See [CITATION.cff](CITATION.cff). Please cite both the artifact and the paper.
 The paper is on arXiv as [2612.00752](https://arxiv.org/abs/2612.00752)
-(DOI 10.48550/arXiv.2612.00752).
+(DOI [10.48550/arXiv.2612.00752](https://doi.org/10.48550/arXiv.2612.00752)).
 
 ## License
 
